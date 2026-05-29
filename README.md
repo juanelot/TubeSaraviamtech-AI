@@ -75,11 +75,6 @@ Variables requeridas en `.env.local`:
 # Base de datos (SQLite local)
 DATABASE_URL="file:../dev.db"
 
-# Auth.js
-AUTH_SECRET="genera-un-string-aleatorio-de-32-chars"
-AUTH_GOOGLE_ID="tu-google-oauth-client-id"
-AUTH_GOOGLE_SECRET="tu-google-oauth-client-secret"
-
 # OpenAI
 OPENAI_API_KEY="sk-..."
 
@@ -114,12 +109,6 @@ Abre [http://localhost:3000](http://localhost:3000) en tu navegador.
 3. Habilita **YouTube Data API v3**
 4. Ve a Credenciales → Crear credencial → Clave de API
 5. Copia la clave en `YOUTUBE_API_KEY`
-
-### Google OAuth (para autenticación)
-1. En Google Cloud Console → Credenciales → Crear credencial → ID de cliente OAuth 2.0
-2. Tipo de aplicación: Aplicación web
-3. URIs de redireccionamiento autorizados: `http://localhost:3000/api/auth/callback/google`
-4. Copia el Client ID y Client Secret
 
 ### OpenAI
 1. Ve a [platform.openai.com](https://platform.openai.com/)
