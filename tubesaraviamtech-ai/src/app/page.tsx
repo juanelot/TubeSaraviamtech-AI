@@ -22,12 +22,6 @@ export default function Home() {
       />
 
       <div className="relative z-10 text-center max-w-3xl">
-        {/* Badge */}
-        <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-violet-500/30 bg-violet-500/10 px-4 py-1.5 text-sm text-violet-300 backdrop-blur-sm">
-          <span className="h-1.5 w-1.5 rounded-full bg-violet-400 animate-pulse" />
-          Plataforma SaaS impulsada por IA
-        </div>
-
         {/* Heading */}
         <h1 className="text-6xl font-bold tracking-tight text-white mb-5 leading-tight">
           TubeSaraviamtech{" "}
